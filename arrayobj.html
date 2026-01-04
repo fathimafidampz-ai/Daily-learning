@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const fruits=[{name:"apple", color:"red", calories:95},
+                      {name:"Orange", color:"orange", calories:62},
+                      {name:"pineapple", color:"yellow", calories:82}];
+    
+
+    //......forEach()........
+    //fruits.forEach(fruit => console.log(fruit.name));
+
+        //.....map()........
+       //const fruitName= fruits.map(fruit => console.log(fruit.name));
+       
+       //........filter.........
+      // const yellowfruit = fruits.filter(fruit=> fruit.color === "yellow");
+       // console.log(yellowfruit)
+
+       //.......reduce........
+       const maxfruits = fruits.reduce((max, element) => fruits.calories > max.calories ? fruit : max);
+        console.log(maxfruits)
+    </script>
+</body>
+</html>

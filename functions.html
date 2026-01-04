@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+            <h1 id="heading">Temperature conversion </h1>
+            <input type="number" id="textbox" value="0"><br><br>
+
+            <input type="radio" id="cel2far">
+            <label>Celcius to fahreinheit</label><br><br>
+
+
+            <input type="radio" id="far2cel"> 
+            <label>Fahrenheit to Celcius</label><br><br>
+
+
+            <button id="submitbtm" onclick=convert()>Submit</button>
+            <p id="result"></p>
+
+
+        <script>
+            const textbox = document.getElementById("textbox");
+            const submitbtm = document.getElementById("submitbtn");
+            const cel2far= document.getElementById("cel2far");
+            const far2cel = document.getElementById("far2cel");
+            const result = document.getElementById("result");
+
+            let temp;
+
+            function convert(){
+                if (cel2far.checked){
+                    temp = Number(textbox.value);
+                    temp = temp * 9 / 5 + 32;
+                    result.textContent = temp.toFixed(1) +"°F";
+
+
+                }else if(far2cel.checked){
+                    temp = Number(textbox.value) ;
+                    temp = (5/9) *(temp - 32) ;
+                    result.textContent= temp.toFixed(1) +"°C";
+
+                }
+                else{
+                    result.textContent= "select a unit";
+                }
+
+                
+            }
+            
+
+        </script>
+</body>
+</html>

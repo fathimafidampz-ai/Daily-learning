@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .box{
+        width: 50%;
+        border: 1px solid black;
+        height: 100px;
+       
+
+    }
+    body{
+        display: grid;
+        justify-items: center;
+    }
+</style>
+<body>
+  
+    <div id="box1" class="box"></div>
+    <div id="box2"  class="box"></div>
+    <div id="box3" class="box"></div>
+    <div id="box4" class="box"></div>
+
+    <script>
+       const myh1 = document.createElement("h1");
+       myh1.style.textAlign = "center";
+       myh1.textContent="i love me a lot, and i thank myself";
+       myh1.style.color= "red";
+       //document.getElementById("box2").append(myh1)
+        
+       //const box3 = document.getElementById("box3");
+        //document.body.insertBefore(myh1 , box3);
+
+        const box = document.querySelector(".box");
+        document.body.insertBefore(myh1, box4)
+
+    </script>
+</body>
+</htm

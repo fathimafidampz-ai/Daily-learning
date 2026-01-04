@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const minnum = 1;
+        const maxnum = 50;
+        const computer = Math.floor(Math.random * (maxnum-minnum+ 1 ) )+minnum;
+        let attempts = 0;
+        let guess;
+        let running = true;
+
+        while (running){
+           
+            window.prompt(`Enter a number between ${minnum} - ${maxnum}`)    ;
+            guess = Number(guess);
+
+            if(isNaN(guess)){
+                window.prompt("enter a valid number")
+            }else if(guess < minnum || guess > maxnum){
+                window.prompt("enter number between 1 - 50");
+            }else{
+                attempts++;
+                if(guess < computer){
+                    window.alert("too low, try again");
+                } else if(guess > computer){
+                    window.alert("too high, try again");
+                
+                }else{
+                    window.alert(`correct, your number ${answer} is the answer`);
+                    running=false;
+                }
+            }
+        }
+
+    </script>
+</body>
+</html>

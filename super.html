@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class Animal{
+            constructor(name, age){
+                
+                this.name = name;
+                this.age = age;
+                
+            }
+            move(speed){
+                console.log(`the ${this.name} moves at speed of ${speed}`);
+            }
+            
+        }
+            
+        
+        class Rabbit extends Animal{
+            constructor(name, age, runspeed){
+                super(name,age);
+                
+                this.runspeed = runspeed
+            }
+            run(){
+                console.log(`this animal ${this.name} can run`)
+                super.move(this.runspeed)
+            }
+        }
+        class Fish extends Animal{
+            constructor(name, age, swimspeed){
+                super(name,age);
+               
+                this.swimspeed = swimspeed
+            }
+            swim(){
+                console.log(`this ${this.name} can swim`)
+                  super.move(this.swimspeed)
+            }
+        }
+        class Hawk extends Animal{
+            constructor(name, age, flyspeed){
+                super(name,age);
+               
+                this.flyspeed = flyspeed
+            }
+            fly(){
+                console.log(`this ${this.name} can swim`);
+                super.move(this.flyspeed)
+            }
+        }
+
+      const rabbitdet= new Rabbit("rabbit",1,25);
+      const fish = new Fish("fish", 1,12);
+      const hawk = new Hawk("hawk",3,50);  
+
+        fish.swim();
+    </script>
+    
+</body>
+</html>

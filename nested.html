@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        /*const person={
+            fullName : "fathima fida",
+            age:19,
+            isStudent: true,
+            hobbies:"singing",
+            address:{
+                street: "124 conch st",
+                city: "calicut",
+                country:"India"
+            }
+        }
+        for (const  property in person.address){
+            console.log(person.address[property]);
+        }*/
+       class person{
+        constructor(name, age,...address){
+            this.name= name;
+            this.age=age;
+            this.address = new Address(...address);
+        }
+
+       }
+       class Address{
+        constructor(street, city,country){
+            this.street=street;
+            this.city=city;
+            this.country=country;
+        }
+       }
+       const person1 = new person("fathima",19,"124 conch st",
+                                                "calicut",
+                                                "india"
+       );
+       const person2 = new person("fida",19,"124 ABC st",
+                                                "Malappuram",
+                                                "india"
+       );
+       console.log(person1.address.street);
+    </script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    #box{
+        width: 300px;
+        height: 300px;
+        background-color: red;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 4.5rem;
+        font-weight: bold;
+        
+    }
+</style>
+<body>
+    <div id="box">Hi😁</div>
+    <script>
+        const box= document.getElementById("box");
+        box.addEventListener("click", (event) => {
+            event.target.style.backgroundColor= "skyblue";
+            event.target.textContent ="Bye😕"
+        })
+        box.addEventListener("mouseover", event => {
+            event.target.style.backgroundColor="lightgreen";
+            event.target.textContent="don't😑";
+
+        }) 
+        box.addEventListener("mouseout", event => {
+            event.target.style.backgroundColor="red";
+            event.target.textContent="Hi😁";
+
+        }) 
+    </script>
+</body>
+</html>

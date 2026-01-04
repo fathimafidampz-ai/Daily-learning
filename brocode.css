@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#btn{
+   
+display: flex;
+justify-content: center;
+margin-top: 20px;
+
+    
+   
+}
+#btn button{
+    padding: 12px ;
+    font-size: 1.3em;
+    cursor: pointer;
+    margin:2px 3px ;
+    background-color: rgb(159, 215, 230);
+    border-color:159, 215, 230 ;
+    
+}
+#btn button:hover{
+    background-color: rgb(0, 255, 242);
+}
+#countLabel{
+    display: block;
+    text-align: center;
+   padding: 3px;
+   font-size: 5em;
+    margin-top:200px;
+   
+    
+}

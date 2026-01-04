@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class Rectangle{
+            constructor(width, height){
+                this.width = width;
+                this.height= height;
+            }
+
+            set width(newwidth){
+                if (newwidth > 0){
+                    this._width = newwidth;
+                }
+                else{
+                    console.error("width must be positive vale");
+                }
+            }
+        
+        set height(newwidth){
+                if (newheight > 0){
+                    this._height = newwidth;
+                }
+                else{
+                    console.error("height must be positive vale");
+                }
+            }
+            get width(){
+                return this._width
+            }
+             get height(){
+                return this._height
+            }
+        }
+        
+
+        const rectancle = new Rectangle(34,43);
+        rectancle.width= 5;
+        rectancle.height =6;
+
+        console.log( rectancle.width);
+        console.log(rectancle.height);
+    </script>
+</body>
+</html>

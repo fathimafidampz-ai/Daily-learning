@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const grades =[75, 50, 90, 80,65,95];
+        const minimum = grades.reduce(getmini);
+        console.log(minimum);
+        function getmini(accumulator, element){
+            return Math.min(accumulator,element);
+        }
+
+    </script>
+</body>
+</html>

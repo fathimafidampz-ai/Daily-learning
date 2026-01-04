@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        margin: 0;
+    }
+    #myimg{
+        width: 300px;
+        height: 300px;
+    }
+    #btn{
+        font-size: 30px;
+        border-radius: 12px;
+    }
+</style>
+<body>
+    
+    <img src ="background-image.jpg" id="myimg">
+    <br>
+    <button id="btn">Hide</button>
+
+
+    <script>
+        const btn = document.getElementById("btn");
+        const myimg = document.getElementById("myimg");
+
+        btn.addEventListener("click", event => {
+            if( myimg.style.display==="none"){
+                myimg.style.display="block";
+                btn.textContent="Hide";
+            }
+
+           else{myimg.style.display="none"; 
+            btn.textContent = "Show";
+        }
+        })
+        
+
+    </script>
+</body>
+</html>

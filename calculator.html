@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+body{
+    margin: 0;
+    background-color: rgb(231, 235, 238);
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+#btns{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    padding: 10px;
+    gap: 12px;
+    background-color: rgb(26, 21, 21);
+    
+   
+
+    
+}
+#typeArea{
+     width: 92%;
+    padding: 20px;
+    font-size: 5rem;
+    text-align: left;
+    border: none;
+    background-color: rgb(68, 68, 68);
+    color: white; 
+    
+}
+button{
+    height: 100px;
+    width: 100px;
+    border-radius: 50px;
+    border: none;
+    color: white;
+    background-color: rgb(92, 92, 92);
+    font-size: 3.5rem;
+    cursor: pointer;
+
+}
+#calculator{
+    border-radius: 15px;
+    max-width: 500px;
+    overflow: hidden;
+    
+}
+#operator{
+    background-color: orange;
+}
+#operator:hover{
+    background-color: rgb(255, 196, 87);
+}
+#bgbtn:hover{
+    background-color: rgb(139, 139, 139);
+}
+</style>
+<body>
+ <div id="calculator">
+    <input id="typeArea" readonly>
+        <div id="btns">
+        <button onclick="display('+')" id="operator">+</button>
+        <button onclick="display('7')" id="bgbtn">7</button>
+        <button onclick="display('8')"id="bgbtn">8</button>
+        <button onclick="display('9')"id="bgbtn">9</button>
+        <button onclick="display('-')" id="operator">-</button>
+        <button onclick="display('4')" id="bgbtn">4</button>
+        <button onclick="display('5')" id="bgbtn">5</button>
+        <button onclick="display('6')" id="bgbtn">6</button>
+        <button onclick="display('*')" id="operator">*</button>
+        <button onclick="display('1')" id="bgbtn">1</button>
+        <button onclick="display('2')" id="bgbtn">2</button>
+        <button onclick="display('3')" id="bgbtn">3</button>
+        <button onclick="display('/')" id="operator">/</button>
+        <button onclick="display('0')" id="bgbtn">0</button>
+        <button onclick="display('.')" id="bgbtn">.</button>
+        <button onclick="result('=')"id="bgbtn">=</button>
+        <button onclick="cleardisplay('c')" id="operator">c</button>
+
+        </div>
+ </div>
+    <script>
+        const typeArea = document.getElementById("typeArea");
+
+        function display(input){
+            typeArea.value += input; 
+        }
+        function cleardisplay(){
+            typeArea.value ="";
+        }
+        function result(){
+            typeArea.value = eval(typeArea.value)
+        }
+    </script>
+</body>
+</html
